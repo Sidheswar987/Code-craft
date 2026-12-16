@@ -1,0 +1,6 @@
+{
+  "name": "CodeCraft",
+  "description": "An interactive HTML, CSS, and JavaScript coding game with hands-on puzzles, live web preview, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
